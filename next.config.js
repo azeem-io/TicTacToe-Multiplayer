@@ -25,4 +25,3 @@ const nextConfig = {
 };
 
 module.exports = nextConfig;
-// process.env.NODE_ENV === "development" ? nextConfig : withPWA(nextConfig);
